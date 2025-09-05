@@ -1,0 +1,20 @@
+{
+  "name": "bun-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx bun ./server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bun": "^1.2.21"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.21",
+    "@types/browser-sync": "^2.26.0",
+    "browser-sync": "^3.0.4"
+  }
+}
